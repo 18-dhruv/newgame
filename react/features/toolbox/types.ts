@@ -52,6 +52,7 @@ export type ToolbarButton = 'camera' |
     'sharedvideo' |
     'shortcuts' |
     'stats' |
+    'taboo' |
     'tileview' |
     'toggle-camera' |
     'videoquality' |

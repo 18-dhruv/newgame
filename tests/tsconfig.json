@@ -1,0 +1,28 @@
+{
+    "compilerOptions": {
+        "allowSyntheticDefaultImports": true,
+        "esModuleInterop": true,
+        "module": "NodeNext",
+        "moduleResolution": "NodeNext",
+        "target": "ES2024",
+        "lib": ["ES2024", "DOM"],
+        "types": ["node", "mocha", "@wdio/globals/types"],
+        "skipLibCheck": true,
+        "strict": true,
+        "noImplicitAny": true,
+        "strictPropertyInitialization": false,
+        "resolveJsonModule": true,
+        "noEmit": true,
+        "baseUrl": ".."
+    },
+    "include": [
+        "./**/*.ts",
+        "../react/features/**/*.ts",
+        "../react/features/**/*.tsx",
+        "../custom.d.ts",
+        "../globals.d.ts"
+    ],
+    "exclude": [
+        "../node_modules"
+    ]
+}

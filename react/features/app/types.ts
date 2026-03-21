@@ -73,6 +73,7 @@ import { IShareRoomState } from '../share-room/reducer';
 import { ISharedVideoState } from '../shared-video/reducer';
 import { ISpeakerStatsState } from '../speaker-stats/reducer';
 import { ISubtitlesState } from '../subtitles/reducer';
+import { ITabooState } from '../taboo/reducer';
 import { ITalkWhileMutedState } from '../talk-while-muted/reducer';
 import { IToolboxState } from '../toolbox/reducer';
 import { ITranscribingState } from '../transcribing/reducer';
@@ -164,6 +165,7 @@ export interface IReduxState {
     'features/shared-video': ISharedVideoState;
     'features/speaker-stats': ISpeakerStatsState;
     'features/subtitles': ISubtitlesState;
+    'features/taboo': ITabooState;
     'features/talk-while-muted': ITalkWhileMutedState;
     'features/testing': ITestingState;
     'features/toolbox': IToolboxState;

@@ -1,3 +1,5 @@
+import { IStore } from '../app/types';
+
 import {
     CLOSE_TABOO_PANEL,
     ICloseTabooPanelAction,
@@ -24,5 +26,19 @@ export function openTabooPanel(): IOpenTabooPanelAction {
 export function closeTabooPanel(): ICloseTabooPanelAction {
     return {
         type: CLOSE_TABOO_PANEL
+    };
+}
+
+
+/**
+ * Toggles the taboo panel.
+ *
+ * @returns {Function}
+ */
+export function toggleTabooPanel() {
+    return (dispatch: IStore['dispatch'], getState: IStore['getState']) => {
+        const { isOpen } = getState()['features/taboo'];
+
+        dispatch(isOpen ? closeTabooPanel() : openTabooPanel());
     };
 }

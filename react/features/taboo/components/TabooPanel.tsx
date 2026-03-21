@@ -1,7 +1,7 @@
 /**
- * Placeholder taboo panel component.
+ * Placeholder taboo panel component for non-web platforms.
  *
- * @returns {React.ReactElement}
+ * @returns {null}
  */
 function TabooPanel() {
     return null;

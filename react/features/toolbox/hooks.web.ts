@@ -55,6 +55,7 @@ import SpeakerStats from '../speaker-stats/components/web/SpeakerStats';
 import { isSpeakerStatsDisabled } from '../speaker-stats/functions';
 import { useSpeakerStatsButton } from '../speaker-stats/hooks.web';
 import { useClosedCaptionButton } from '../subtitles/hooks.web';
+import { useTabooButton } from '../taboo/hooks.web';
 import { toggleTileView } from '../video-layout/actions.any';
 import { shouldDisplayTileView } from '../video-layout/functions.web';
 import { useTileViewButton } from '../video-layout/hooks';
@@ -290,6 +291,7 @@ export function useToolboxButtons(
     const participants = useParticipantPaneButton();
     const tileview = useTileViewButton();
     const chat = useChatButton();
+    const taboo = useTabooButton();
     const cc = useClosedCaptionButton();
     const polls = usePollsButton();
     const filesharing = useFileSharingButton();
@@ -316,6 +318,7 @@ export function useToolboxButtons(
         profile,
         desktop: desktopSharing,
         chat,
+        taboo,
         raisehand,
         reactions,
         'participants-pane': participants,

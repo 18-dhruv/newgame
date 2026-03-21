@@ -5,7 +5,7 @@ import { translate } from '../../base/i18n/functions';
 import { IconDotsHorizontal } from '../../base/icons/svg';
 import AbstractButton, { IProps as AbstractButtonProps } from '../../base/toolbox/components/AbstractButton';
 import { closeOverflowMenuIfOpen } from '../../toolbox/actions.web';
-import { closeTabooPanel, openTabooPanel } from '../actions';
+import { toggleTabooPanel } from '../actions';
 
 interface IProps extends AbstractButtonProps {
     _isOpen: boolean;
@@ -41,7 +41,7 @@ class TabooButton extends AbstractButton<IProps> {
         const { dispatch } = this.props;
 
         dispatch(closeOverflowMenuIfOpen());
-        dispatch(this.props._isOpen ? closeTabooPanel() : openTabooPanel());
+        dispatch(toggleTabooPanel());
     }
 }
 

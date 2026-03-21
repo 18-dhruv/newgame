@@ -3,10 +3,8 @@ import { useDispatch, useSelector } from 'react-redux';
 import { makeStyles } from 'tss-react/mui';
 
 import { IReduxState } from '../../app/types';
-import { isMobileBrowser } from '../../base/environment/utils';
 import { IconCloseLarge } from '../../base/icons/svg';
 import ClickableIcon from '../../base/ui/components/web/ClickableIcon';
-import Drawer from '../../toolbox/components/web/Drawer';
 import { closeTabooPanel } from '../actions';
 
 const useStyles = makeStyles()(theme => {
@@ -20,11 +18,15 @@ const useStyles = makeStyles()(theme => {
             height: '100%',
             position: 'relative',
             width: '315px',
-            zIndex: 1
-        },
 
-        drawerPanel: {
-            minHeight: '30dvh'
+            '@media (max-width: 580px)': {
+                height: '100dvh',
+                left: 0,
+                position: 'fixed',
+                right: 0,
+                top: 0,
+                width: '100%'
+            }
         },
 
         header: {
@@ -50,7 +52,7 @@ const useStyles = makeStyles()(theme => {
 });
 
 /**
- * Web taboo panel component.
+ * Placeholder taboo panel.
  *
  * @returns {React.ReactElement | null}
  */
@@ -67,8 +69,10 @@ function TabooPanel() {
         return null;
     }
 
-    const panelContent = (
-        <>
+    return (
+        <div
+            className = { classes.tabooPanel }
+            id = 'taboo-panel'>
             <div className = { classes.header }>
                 <span className = { classes.title }>
                     Taboo
@@ -81,25 +85,6 @@ function TabooPanel() {
             <div className = { classes.content }>
                 Taboo panel
             </div>
-        </>
-    );
-
-    if (isMobileBrowser()) {
-        return (
-            <Drawer
-                className = { classes.drawerPanel }
-                isOpen = { isOpen }
-                onClose = { onClose }>
-                { panelContent }
-            </Drawer>
-        );
-    }
-
-    return (
-        <div
-            className = { classes.tabooPanel }
-            id = 'taboo-panel'>
-            { panelContent }
         </div>
     );
 }

@@ -124,7 +124,8 @@ export const MAIN_TOOLBAR_BUTTONS_PRIORITY = [
     'feedback',
     'download',
     'help',
-    'custom-panel'
+    'custom-panel',
+    'taboo'
 ];
 
 export const TOOLBAR_TIMEOUT = 4000;
@@ -180,6 +181,7 @@ export const TOOLBAR_BUTTONS: ToolbarButton[] = [
     'sharedvideo',
     'shortcuts',
     'stats',
+    'taboo',
     'tileview',
     'toggle-camera',
     'videoquality',
@@ -215,6 +217,7 @@ export const VISITORS_MODE_BUTTONS: ToolbarButton[] = [
     'raisehand',
     'settings',
     'stats',
+    'taboo',
     'tileview',
     'videoquality'
 ];
